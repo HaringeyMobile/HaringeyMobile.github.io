@@ -7,7 +7,7 @@ permalink: /math-practice/privacy
 # Privacy Policy
 
 **Effective Date:** 25 November 2026  
-**Last Updated:** 25 November 2026
+**Last Updated:** 29 December 2026
 
 This Privacy Policy describes how **Haringey Mobile** ("we," "us," or "our") collects, uses, and shares information when you use **Math Practice** (the "App"), an educational app offering interactive lessons and practice across multiple math topics, including Fractions, Percentages, Negative Numbers, and more.
 
@@ -30,6 +30,7 @@ The App uses the following services to support core functionality:
 * **Firebase Analytics & Crashlytics:** Provide anonymized usage analytics and crash diagnostics to help us improve app stability and educational features.
 * **Native Game Services:** Google Play Games Services, including optional Saved Games cloud sync for progress, and Apple Game Center for achievements and leaderboards, may collect or store activity according to Google and Apple's privacy policies.
 * **Payment Processing:** Google Play and, where applicable, the Apple App Store handle all purchases. We do not receive or store your full payment details.
+* **Language-pack downloads:** If you choose to download additional language content, the App retrieves public static files from Cloudflare R2. These download requests do not include your account details or an app-generated device identifier. Cloudflare processes your IP address and basic request information to route and deliver the files; we do not use these requests to identify you.
 
 ## 2. How We Use Your Information
 * **Account and Synchronization:** To authenticate an optional account and synchronize your progress and in-app purchase entitlements.
